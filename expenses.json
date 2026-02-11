@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1770787174100",
+    "title": "spain",
+    "amount": 500,
+    "category": "Travel",
+    "date": "2026-01-11T05:19:34.042Z"
+  },
+  {
+    "id": "1770787192893",
+    "title": "Dinner",
+    "amount": 200,
+    "category": "Food",
+    "date": "2026-01-11T05:19:52.886Z"
+  },
+  {
+    "id": "1770803425249",
+    "title": "CocaCola",
+    "amount": 80,
+    "category": "Brevrage",
+    "date": "2026-02-11T09:50:25.209Z"
+  },
+  {
+    "id": "1770823827859",
+    "title": "Coffee",
+    "amount": 50,
+    "category": "Brevrage",
+    "date": "2026-02-11T15:30:27.783Z"
+  }
+]
